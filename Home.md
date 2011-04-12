@@ -44,8 +44,9 @@ XXX random games encourage skill over memorization which encourages the fun kind
 
 XXX random games discourage creativity that takes away from the player because a cut-scene can't "fit" anywhere
 
+## From here...
 
-
+* [Games to Implement]
 
 
 
