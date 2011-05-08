@@ -47,6 +47,7 @@ XXX random games discourage creativity that takes away from the player because a
 ## From here...
 
 * [[Games to Implement]]
+* [[Game Concepts]]
 
 
 
