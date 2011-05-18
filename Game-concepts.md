@@ -21,3 +21,5 @@ Random ideas:
 - Imagine the world has having two levels: crouching switches between them
 - Model sound as I've read of in roguelikes
 - Game Over if detected
+- Disguises
+- Hack computers to turn off cameras, revise routes, etc
