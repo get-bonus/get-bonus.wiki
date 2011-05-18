@@ -13,6 +13,7 @@ I wonder if there are other games where a role-reversal makes sense?
 Since I've just been playing some Metal Gear games, I'm thinking more about sneaking games, and in particular 2D sneaking games.
 
 Random ideas:
+
 - Octagon; Opaque Serpent; Steel Cog; random save quotes from Wikiquotes; LOL
 - Don't have bizarre 360 degree view-through walls, instead have an accurate cone of vision with a faded (last seen) view of everything else, like a roguelike
 - Have the ability to hold breath always, so gas rooms are more tense
