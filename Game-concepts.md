@@ -7,3 +7,16 @@ The planning stage of the game is obvious and seems like it could be fun. I thin
 If the player has an active role, then one issue is what the challenge actually is. From the above, it seems like the challenge is dealing with the information overload. Another way to introduce a challenge is to have false penetration signals---like random creaking, wind blowing, rats walking around, etc---so that the player (and the AI) can never be sure which of the many sounds and signals are actually from the spy.
 
 I wonder if there are other games where a role-reversal makes sense?
+
+# 2D Sneaking Game
+
+Since I've just been playing some Metal Gear games, I'm thinking more about sneaking games, and in particular 2D sneaking games.
+
+Random ideas:
+- Octagon; Opaque Serpent; Steel Cog; random save quotes from Wikiquotes; LOL
+- Don't have bizarre 360 degree view-through walls, instead have an accurate cone of vision with a faded (last seen) view of everything else, like a roguelike
+- Have the ability to hold breath always, so gas rooms are more tense
+- Level generation as path generation seems like it should work
+- Imagine the world has having two levels: crouching switches between them
+- Model sound as I've read of in roguelikes
+- Game Over if detected
