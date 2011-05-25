@@ -1,6 +1,7 @@
 * Action: Stealth (Metal Gear Solid, Metal Gear 2: Solid Snake, MGS Ghost Babel)
 * Action Platformer: Gun (Metroid, Contra, Mega Man)
 * Action Platformer: Melee (Castlevania, Ninja Gaiden)
+* Action: Melee (Bayonetta, Muramasa)
 * Brawler (River City Ransom, TMNT)
 * Fighting (Street Fighter II)
 * Maze (Pac Man)
