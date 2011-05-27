@@ -23,3 +23,24 @@ Random ideas:
 - Game Over if detected
 - Disguises
 - Hack computers to turn off cameras, revise routes, etc
+
+# Training Modes
+
+When I play shmups, my goal is to 1CC the game and get a high score. Many games have "Training" modes where you can play stages separately (and their bosses) with customized settings. I've heard that Ikaruga on the Gamecube allowed you to play pieces of levels and phases of bosses, but I've never played it.
+
+These systems are pretty inadequate for me because it is hard to calibrate the settings precisely, the selection are too coarse, and it is problematic to balance your skill across the whole game.
+
+I think you could use the ideas behind Space Repetition systems (like Anki) to make this sort of thing better. I'm imagining something where you set your goal (1CC, high score, n lives, n bombs, n lives per level, etc.) [or perhaps it has a pre-set sequence of goals that build on one another.] And then every time you turn on the game it selects which pieces of the game you should play---at the level of enemy "waves". As you play, it grabs many many save states for intermediate points; replacing older ones with newer ones when you perform better. If you ever break your goal, you "fail" that wave and it will be rescheduled "soon", but you will also get waves you've been successful at scheduled again at some point. In addition, you'd get sequences of waves scheduled as a bunch so you would actually play through entire levels, bosses, the game, etc.
+
+For high scoring goals, you'd have to meet your best score from before or beat it.
+
+I think it would also be important to communicate what success is. I think you could do this a few ways: first, slow motion replay of what led up to your death; second, replay of your previous successes; third, replay of other's successes---either players at the same rank as you or experts, so you can "see how it is done".
+
+The goal of this is to manage the large task of mastering a complicated game like this through small training exercises, while keeping the early levels and complete play skill alive. I find a major problem in my shmup practice is that I'll practice later levels to the detriment of earlier ones, or it will take me a LOOOONG time to get good at early parts so I don't even get to the later ones and enjoy them, etc. Something like this would be really nice.
+
+The same concept could work in all action games, I think. This might be an effective way to promote difficult game genres like this to modern gamers with short attention spans. Naturally meeting each new kind of goal is very conducive to achievement systems.
+
+
+
+
+
