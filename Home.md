@@ -44,6 +44,8 @@ XXX random games encourage skill over memorization which encourages the fun kind
 
 XXX random games discourage creativity that takes away from the player because a cut-scene can't "fit" anywhere
 
+XXX a major challenge of random games is giving a believable consistency. For example, in SMB1, you go down a pipe in 1-1, are underground in 1-2, etc. But then again, the maps in Castlevania games are pretty crazy on a global scale (but very sensible locally)
+
 ## From here...
 
 * [[Games to Implement]]
