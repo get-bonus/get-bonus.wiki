@@ -22,3 +22,4 @@
 * Sports: Simulation (Baseball Stars)
 * Tactics: Military (Advance Wars)
 * Tactics: RPG (Ogre Battle, Final Fantasy Tactics)
+* Tactics: Card-based (Metal Gear Acid)
