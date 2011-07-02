@@ -51,7 +51,9 @@ XXX a major challenge of random games is giving a believable consistency. For ex
 * [[Games to Implement]]
 * [[Game Concepts]]
 
+## Resources
 
-
+* [Some articles about great platformer design](http://www.reddit.com/r/truegaming/comments/icgqo/platformers_and_nostalgia/c236obs)
+* [Game playthroughs to jog the memory about what was great about them](http://www.reddit.com/r/gaming/comments/idjo3/mega_playthrough_collection_castlevania_contra/)
 
 
