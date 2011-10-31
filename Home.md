@@ -55,5 +55,5 @@ XXX a major challenge of random games is giving a believable consistency. For ex
 
 * [Some articles about great platformer design](http://www.reddit.com/r/truegaming/comments/icgqo/platformers_and_nostalgia/c236obs)
 * [Game playthroughs to jog the memory about what was great about them](http://www.reddit.com/r/gaming/comments/idjo3/mega_playthrough_collection_castlevania_contra/)
-
+* [2D Camera Control Algorithm Analysis](http://www.gamesetwatch.com/2011/10/super_mario_worlds_camera_expl.php?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+gamesetwatch+%28GameSetWatch%29&utm_content=Google+Reader) -- Free Lock, Bottom Lock, Top Lock, Platform Lock
 
