@@ -40,7 +40,13 @@ The goal of this is to manage the large task of mastering a complicated game lik
 
 The same concept could work in all action games, I think. This might be an effective way to promote difficult game genres like this to modern gamers with short attention spans. Naturally meeting each new kind of goal is very conducive to achievement systems.
 
+# Roguelike Platformers
 
+(XXX Expand)
+
+XXX Fundamental ideas: Fairness, consequences, hunger, skill
+
+Super Mario 3D Land --- Timer and Dark Mario
 
 
 

@@ -56,4 +56,11 @@ XXX a major challenge of random games is giving a believable consistency. For ex
 * [Some articles about great platformer design](http://www.reddit.com/r/truegaming/comments/icgqo/platformers_and_nostalgia/c236obs)
 * [Game playthroughs to jog the memory about what was great about them](http://www.reddit.com/r/gaming/comments/idjo3/mega_playthrough_collection_castlevania_contra/)
 * [2D Camera Control Algorithm Analysis](http://www.gamesetwatch.com/2011/10/super_mario_worlds_camera_expl.php?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+gamesetwatch+%28GameSetWatch%29&utm_content=Google+Reader) -- Free Lock, Bottom Lock, Top Lock, Platform Lock
-
+* [Amazing Mega Man Sprite video](http://www.destructoid.com/badass-this-mega-man-zero-sprite-film-is-intense-219349.phtml) -- Look at for awesome attacks 
+* [Great discussion of Link to the Past](http://www.1up.com/do/blogEntry?bId=9094196)
+* Sequelitis is awesome
+** [Castlevania vs Castlevania 2](https://www.youtube.com/watch?v=Aip2aIt0ROM&feature=sh_e_se&list=SL) -- Wastes your time, boring palette, poor planning
+** [Mega Man X is the best example of conveyance ever](https://www.youtube.com/watch?v=8FpigqfcvlM&src_vid=ww_PjqYQi5E&annotation_id=annotation_676863&feature=iv) -- Also does a great job by having you and X feel the same
+** [Super Castlevania 4 breaks the rules of Castlevania but keeps the form](https://www.youtube.com/watch?v=ww_PjqYQi5E&feature=sh_e_top&list=SL) -- And it doesn't work
+* [Good summary of Mega Man game play](http://8bithorse.blogspot.com/2012/02/mega-man-zx-advent.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2Fjqoc+%288+Bit+Horse%29)
+* [8 Bit Horse summary of Demon's Crest](http://8bithorse.blogspot.com/2010/02/demons-crest.html)  
