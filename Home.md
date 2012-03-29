@@ -1,50 +1,144 @@
 # Get Bonus
 
-The Get Bonus project is an experiment in game design, software engineering, functional programming, and language runtimes. It is based on the premise that if you build something that no one has done before, with high aesthetic standards, then you will discover something new.
+The Get Bonus project is an experiment in game design, software
+engineering, functional programming, and language runtimes. It is
+based on the premise that if you build something that no one has done
+before, with high aesthetic standards, then you will discover
+something new.
 
 ## Programming
 
-In this case, our goal is to build fun, polished playable console-style video games in the [Racket programming language](http://racket-lang.org/) while restricting ourselves to predominantly functional disposition. There are many hobbyist, experimental, and student video games written in Racket and function languages generally. Many of these games are not "console-style" or polish and many take large departures from admirable functional programming practice in the interest of expediency. If you are willing to write ugly code, you might as well write ugly code in C.
+In this case, our goal is to build fun, polished playable
+console-style video games in the
+[Racket programming language](http://racket-lang.org/) while
+restricting ourselves to predominantly functional disposition. There
+are many hobbyist, experimental, and student video games written in
+Racket and function languages generally. Many of these games are not
+"console-style" or polish and many take large departures from
+admirable functional programming practice in the interest of
+expediency. If you are willing to write ugly code, you might as well
+write ugly code in C.
 
-The goal of this program is not necessarily to productize games or develop innovative games, but instead to use video games---hard real-time embedded systems with tight operating environments---as a challenge space to program functionally. If we follow existing functional practices, we predict that performance will suffer and the games will be unplayable. We consider this a hurdle to overcome in either the language runtime (by, for example, improving the compiler and garbage collector) or the programming practice (by, for example, developing new functional abstractions that admit better compilation.)
+The goal of this program is not necessarily to productize games or
+develop innovative games, but instead to use video games---hard
+real-time embedded systems with tight operating environments---as a
+challenge space to program functionally. If we follow existing
+functional practices, we predict that performance will suffer and the
+games will be unplayable. We consider this a hurdle to overcome in
+either the language runtime (by, for example, improving the compiler
+and garbage collector) or the programming practice (by, for example,
+developing new functional abstractions that admit better compilation.)
 
-We will conduct this project by going through the history of video games, reimplementing them as we go. This clearly gives us an advantage in the beginning, because presumably a poorly implemented Racket version of Pac-Man on modern computers can perform as well as the Z80 assembly; but it will be a valuable stepping stone as we discover useful architectural concepts and game components.
+We will conduct this project by going through the history of video
+games, reimplementing them as we go. This clearly gives us an
+advantage in the beginning, because presumably a poorly implemented
+Racket version of Pac-Man on modern computers can perform as well as
+the Z80 assembly; but it will be a valuable stepping stone as we
+discover useful architectural concepts and game components.
 
 ## Game Design
 
-This strategy dovetails nicely into the game design goals of the Get Bonus experiment.
+This strategy dovetails nicely into the game design goals of the Get
+Bonus experiment.
 
-We believe that game design is split between game mechanics and developer creativity. Game mechanics are rule systems that humans find satisfying---perhaps because the rules allow them to express their own creativity. For example, Super Mario Brothers sets up some rules for you to creatively traverse a level; Final Fantasy gives you a battle system you can creatively exploit; etc. In contrast, developer creativity injects the developer's creativity into the game so that the player can be entertained or "surprised". For example, RPGs contain complicated stories and cut-scenes that entertain, etc. Most games combine these two aspects: for example, Super Mario Brothers contains music and art that express developer creativity and provide an atmosphere for game-play, as well as particularly designed levels for that game-play to take place in. Some games focus only on mechanics: for example, many puzzle, multiplayer, 2D shooter, and fighting games have developer creativity only as a tiny embellishment. Etc.
+We believe that game design is split between game mechanics and
+developer creativity. Game mechanics are rule systems that humans find
+satisfying---perhaps because the rules allow them to express their own
+creativity. For example, Super Mario Brothers sets up some rules for
+you to creatively traverse a level; Final Fantasy gives you a battle
+system you can creatively exploit; etc. In contrast, developer
+creativity injects the developer's creativity into the game so that
+the player can be entertained or "surprised". For example, RPGs
+contain complicated stories and cut-scenes that entertain, etc. Most
+games combine these two aspects: for example, Super Mario Brothers
+contains music and art that express developer creativity and provide
+an atmosphere for game-play, as well as particularly designed levels
+for that game-play to take place in. Some games focus only on
+mechanics: for example, many puzzle, multiplayer, 2D shooter, and
+fighting games have developer creativity only as a tiny
+embellishment. Etc.
 
-We believe that game mechanics are eternally relevant and satisfying. The success of the many iterations of Super Mario Brothers (1, 2, 3, World, All Stars, NSMB DS, NSMB Wii, All Stars Wii, etc.) is a great example of this.
+We believe that game mechanics are eternally relevant and
+satisfying. The success of the many iterations of Super Mario Brothers
+(1, 2, 3, World, All Stars, NSMB DS, NSMB Wii, All Stars Wii, etc.) is
+a great example of this.
 
-As we recapitulate video game history, we'd like to make definitive, reusable implementations of important game mechanics---such as Mario-style platforming. These implementations will help describe, maintain, and make available these mechanics for the future.
+As we recapitulate video game history, we'd like to make definitive,
+reusable implementations of important game mechanics---such as
+Mario-style platforming. These implementations will help describe,
+maintain, and make available these mechanics for the future.
 
-In particular, it is very unsatisfying when new games with new developer creativity in them attempt to mimic old mechanics and do so poorly. For example, many modern platform games do not come close to the tight, satisfying control Mario had in 1985. We believe this is due to the expediency present in many development schedules and the greater enjoyment for developers in exploring developer creativity.
+In particular, it is very unsatisfying when new games with new
+developer creativity in them attempt to mimic old mechanics and do so
+poorly. For example, many modern platform games do not come close to
+the tight, satisfying control Mario had in 1985. We believe this is
+due to the expediency present in many development schedules and the
+greater enjoyment for developers in exploring developer creativity.
 
-Perhaps after this experiment, game mechanics will be more standardized so developers can explore their creativity without sacrificing game mechanics for it.
+Perhaps after this experiment, game mechanics will be more
+standardized so developers can explore their creativity without
+sacrificing game mechanics for it.
 
 ## Creativity
 
-We are incredibly pessimistic about our own creativity. Yet, games clearly need some developer creativity to feel right: graphics, music, level design, etc. We cannot justify spending research resources on creating such content through traditional means: paying artists, musicians, and designers. Thus, we will restrict ourselves to using free resources (such as Creative Commons music and art) as well as algorithmically created content.
+We are incredibly pessimistic about our own creativity. Yet, games
+clearly need some developer creativity to feel right: graphics, music,
+level design, etc. We cannot justify spending research resources on
+creating such content through traditional means: paying artists,
+musicians, and designers. Thus, we will restrict ourselves to using
+free resources (such as Creative Commons music and art) as well as
+algorithmically created content.
 
-In fact, by using algorithmically created content---in particular, level design---we can learn more about game design itself. The best way to demonstrate understanding of something is to teach it to someone. The stupider that person is, the better a job you must do. There is nothing stupider than a computer, so procedurally generated content requires a great understanding of that content.
+In fact, by using algorithmically created content---in particular,
+level design---we can learn more about game design itself. The best
+way to demonstrate understanding of something is to teach it to
+someone. The stupider that person is, the better a job you must
+do. There is nothing stupider than a computer, so procedurally
+generated content requires a great understanding of that content.
 
-This will also help ensure that our games are playable by us. Since we can't pay anyone else to test them and we can't rely on others to be passionate about them, we must be our own testers. But if they had static designs---like most games---we would necessarily tire of them (as video game testers often express remorsefully.) But with procedural generation, we hope they will retain their excitement indefinitely.
+This will also help ensure that our games are playable by us. Since we
+can't pay anyone else to test them and we can't rely on others to be
+passionate about them, we must be our own testers. But if they had
+static designs---like most games---we would necessarily tire of them
+(as video game testers often express remorsefully.) But with
+procedural generation, we hope they will retain their excitement
+indefinitely.
 
 ## Other Benefits of Random Content
 
 XXX infinite games don't need expansions
 
-XXX an infinite SMB would destroy all future platformers unless they can create compelling creative content (which would be good) or innovate gameplay (which would also be good), as it stands, new versions of old game play can be worse and still sell because they don't need to compete with the old version.
+XXX an infinite SMB would destroy all future platformers unless they
+can create compelling creative content (which would be good) or
+innovate gameplay (which would also be good), as it stands, new
+versions of old game play can be worse and still sell because they
+don't need to compete with the old version.
 
-XXX random games make unfair design even more unfair which means that it must be taken out which means that it can improve game design
+XXX random games make unfair design even more unfair which means that
+it must be taken out which means that it can improve game design
 
-XXX random games encourage skill over memorization which encourages the fun kind of improvement
+XXX random games encourage skill over memorization which encourages
+the fun kind of improvement
 
-XXX random games discourage creativity that takes away from the player because a cut-scene can't "fit" anywhere
+XXX random games discourage creativity that takes away from the player
+because a cut-scene can't "fit" anywhere
 
-XXX a major challenge of random games is giving a believable consistency. For example, in SMB1, you go down a pipe in 1-1, are underground in 1-2, etc. But then again, the maps in Castlevania games are pretty crazy on a global scale (but very sensible locally)
+XXX a major challenge of random games is giving a believable
+consistency. For example, in SMB1, you go down a pipe in 1-1, are
+underground in 1-2, etc. But then again, the maps in Castlevania games
+are pretty crazy on a global scale (but very sensible locally)
+
+## Challenges 
+
+XXX How do create art assets? Doing massive sprite stealing would be
+possible but create legal problems (that maybe never matter.) Creating
+them by hand requires skills I don't have and don't really want to
+get. Could I design a few really simple things---a box, a circle, a
+triangle---and then combine them in regular ways either by hand or
+algorithmically. It won't look great and there basically be no theme,
+but it could be visually appealing, or at least consistent. As far as
+generating backgrounds and worlds, there are definitely many
+algorithms that could do that and create interesting things.
 
 ## From here...
 
@@ -63,4 +157,11 @@ XXX a major challenge of random games is giving a believable consistency. For ex
 ** [Mega Man X is the best example of conveyance ever](https://www.youtube.com/watch?v=8FpigqfcvlM&src_vid=ww_PjqYQi5E&annotation_id=annotation_676863&feature=iv) -- Also does a great job by having you and X feel the same
 ** [Super Castlevania 4 breaks the rules of Castlevania but keeps the form](https://www.youtube.com/watch?v=ww_PjqYQi5E&feature=sh_e_top&list=SL) -- And it doesn't work
 * [Good summary of Mega Man game play](http://8bithorse.blogspot.com/2012/02/mega-man-zx-advent.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2Fjqoc+%288+Bit+Horse%29)
-* [8 Bit Horse summary of Demon's Crest](http://8bithorse.blogspot.com/2010/02/demons-crest.html)  
+* [8 Bit Horse summary of Demon's Crest](http://8bithorse.blogspot.com/2010/02/demons-crest.html)
+* [What is wrong with Zelda, how to make it good](http://kotaku.com/5885595/zelda-just-keeps-getting-worse-but-it-isnt-beyond-saving)
+* [Tutorials of Zelda](http://www.gamasutra.com/blogs/CaryChichester/20120326/167219/Tutorials_of_Zelda_When_Do_Players_Get_to_quotPlayquot.php)
+* Tim Rogers is amaaaaazing
+** [God Hand video review](https://www.youtube.com/watch?v=t8-ZQV6KqPI&list=UUpU25wScFNqTma3kHOIkwww&index=19&feature=plcp)
+* [QR Codes](https://en.wikipedia.org/wiki/Qr_code) [Implementation](http://fukuchi.org/works/qrencode/index.html.en)
+* [Ziggurat and smart bombs](http://circletoconfirm.tumblr.com/post/18216288392/ziggurat-post-froth-smartbomb)
+* [[http://kotaku.com/5558166/in-praise-of-sticky-friction][In Praise Of Sticky Friction]]

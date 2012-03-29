@@ -6,13 +6,16 @@
 * Action Platformer: RPGy (Castlevania SOTN, Zelda 2, Demon Souls)
 * Action: Melee (Bayonetta, Muramasa)
 * Brawler (River City Ransom, TMNT)
-* Fighting (Street Fighter II)
-* Maze (Pac Man)
+* Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters)
+* Maze (Pac Man, Pac Man CE DX)
 * Platformer: Screen (Bubble Bobble)
 * Platformer: Side-Scroller (Super Mario Brothers)
+* Platformer: Endless Runner (Canabalt)
+* Platformer: Swinging (PixelJunk Eden)
 * Puzzle: Escape (Adventures of Lolo, Chip's Challenge, Escape!)
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines)
-* Puzzle: Assembly (Pentomino/Daedalian Opus)
+* Puzzle: Assembly (Pentomino/Daedalian Opus, Picross)
+* Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
 * Racing: Side-Scroller (Excitebike)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
 * Rhythm (Parappa the Rappa, Project DIVA)
@@ -23,6 +26,7 @@
 * Shooter: Arena (Asteroids, Smash TV)
 * Shooter: Horizontal (Galaga, Gradius, R-Type)
 * Shooter: Vertical (Guardian Legend, Star Soldier, Ikaruga, CAVE)
+* Shooter: Endless Horde (Ziggurat, Angry Birds(?))
 * Sports: Action (Punch Out!, Tecmo Bowl, Super Dodge Ball)
 * Sports: Simulation (Baseball Stars)
 * Tactics: Military (Advance Wars)
@@ -31,8 +35,14 @@
 
 # Sub Concepts
 
+Unique little ticks about some games that don't really count as their
+own kind of game.
+
 * Platforming games with toroid levels pose unique challenges,
   especially when vertically oriented.
+  
+* Auto-scrolling in platformers creates tension. So do time limits in
+  many games. Tension is crucial. Never boring. Always gunning.
   
 * Bosses are hard to do well in platforming games. SMB1 uses them as
   obstacles. SMB2 makes you throw stuff at them. SMB3 makes you jump
@@ -44,3 +54,19 @@
   really different examples---Star Ocean, Tales, Resonance of Fate,
   Eternal Sonata, etc. Even FF has quite a few unique things,
   especially FF13's stagger/paradigm system.
+
+# Analysis
+
+Analysis of games (or genres) to find out what their essence is.
+
+## Super Mario Brothers
+## Dragon Quest
+## Mega Man
+## Final Fantasy XIII
+## Starcraft
+
+## Resources
+
+Take a look at
+[http://www.gamasutra.com/view/feature/132457/game_design_essentials_20_rpgs.php?page=1](Game
+Design Essentials)
