@@ -165,3 +165,4 @@ algorithms that could do that and create interesting things.
 * [QR Codes](https://en.wikipedia.org/wiki/Qr_code) [Implementation](http://fukuchi.org/works/qrencode/index.html.en)
 * [Ziggurat and smart bombs](http://circletoconfirm.tumblr.com/post/18216288392/ziggurat-post-froth-smartbomb)
 * [[http://kotaku.com/5558166/in-praise-of-sticky-friction][In Praise Of Sticky Friction]]
+* [What Makes A Game?](http://www.gamasutra.com/view/feature/167418/what_makes_a_game.php)

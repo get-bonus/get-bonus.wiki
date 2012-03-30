@@ -54,6 +54,12 @@ own kind of game.
   really different examples---Star Ocean, Tales, Resonance of Fate,
   Eternal Sonata, etc. Even FF has quite a few unique things,
   especially FF13's stagger/paradigm system.
+  
+* Desktop Dungeons is an interesting roguelike approach to the
+  grinding/resource management sub-system in most RPGs. Obviously
+  NetHack and Rogue in general are a bit like this too, but I think
+  they emphasize exploration (and are very long) rather than the
+  micro-games I imagine.
 
 # Analysis
 
@@ -61,6 +67,10 @@ Analysis of games (or genres) to find out what their essence is.
 
 ## Super Mario Brothers
 ## Dragon Quest
+
+[http://circletoconfirm.tumblr.com/post/20106153709/what-i-talk-about-when-i-talk-about-dragon-quest-part](Circle
+to Confirm)
+
 ## Mega Man
 ## Final Fantasy XIII
 ## Starcraft
