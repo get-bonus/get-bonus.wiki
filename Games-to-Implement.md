@@ -30,8 +30,9 @@
 * Sports: Action (Punch Out!, Tecmo Bowl, Super Dodge Ball)
 * Sports: Simulation (Baseball Stars)
 * Tactics: Military (Advance Wars)
-* Tactics: RPG (Ogre Battle, Final Fantasy Tactics)
+* Tactics: RPG (Ogre Battle, Final Fantasy Tactics, Descent Board Game)
 * Tactics: Card-based (Metal Gear Acid, Masked Ninja Hanamaru)
+* Tactics: Action (Valkyria Chronicles, Resonance of Face)
 
 # Sub Concepts
 
