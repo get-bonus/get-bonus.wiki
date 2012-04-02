@@ -128,6 +128,10 @@ consistency. For example, in SMB1, you go down a pipe in 1-1, are
 underground in 1-2, etc. But then again, the maps in Castlevania games
 are pretty crazy on a global scale (but very sensible locally)
 
+XXX don't need a lot of time... but could be tempting on a
+Civilization-just-one-more-turn thing. It would be nice to set a timer
+and limit play by day.
+
 ## Challenges 
 
 XXX How do create art assets? Doing massive sprite stealing would be
