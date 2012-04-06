@@ -12,7 +12,7 @@
 * Platformer: Side-Scroller (Super Mario Brothers)
 * Platformer: Endless Runner (Canabalt)
 * Platformer: Swinging (PixelJunk Eden)
-* Puzzle: Escape (Adventures of Lolo, Chip's Challenge, Escape!)
+* Puzzle: Escape (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross)
 * Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
