@@ -40,6 +40,9 @@ from the spy.
 
 I wonder if there are other games where a role-reversal makes sense?
 
+XXX Adversarial platformer where the player launches attacks (lasers,
+enemies, razor blades, etc) at the jump man
+
 # 2D Sneaking Game
 
 Since I've just been playing some Metal Gear games, I'm thinking more
