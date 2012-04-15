@@ -194,10 +194,44 @@ movement blur behind the main character.)
 # Socializing
 
 XXX Always able to say "It sucks" or "It is great". You can pick what
-%tile you want to be in the world to direct your training. You can be
-a pioneer (new random levels) or only play things that others find
-good, etc.
+percentile you want to be in the world to direct your training. You
+can be a pioneer (new random levels) or only play things that others
+find good, etc.
 
 # Arena vs Game
 
 XXX Explain my philosophy
+
+# Panzer Dragoon Ballet
+
+While at the ballet recently, watching the Grand Pas from Paquita, I
+was thinking about how you could capture the essence of ballet in a
+video game.
+
+Something I really love about Bayonetta is how fluid and dance-like
+the actions and animations in that game are, but it is a kind of very
+fast and frenetic dancing. In contrast, ballet is much more elegant
+and controlled, although there are definitely some fast
+parts---especially corps parts and the crowd-pleasing finales of each
+little sequence.
+
+I have the following idea: you dance in the center of an arena and
+enemies slow come towards you, as you do moves and longer and longer
+combos, you target enemies and build energy (a la Dragoon) and then
+you unleash the combo by choosing a crowd-pleaser (like fouetté rond
+de jambe en tournant) which causes damage & knock-back on the
+enemies. This creates a tension between the engulfing enemies and the
+desire to build combos. You could even have enemies that required a
+minimum amount of damage to hurt at all, plus required combo amounts
+for certain pleasers.
+
+One problem in my mind with this system is how to deal with the vast
+choreography available. A simple way is to just encode actual ballets
+and then it plays more like a rhythm/memorization game where you have
+to do certain sequences. That doesn't seem very fun. One problem with
+combo systems, is that they should typically be prefix-free or should
+at least naturally lead from prefixes to the larger moves. That seems
+less possible in ballet. One idea is to have a chording system where
+your first button press determines which other sequence you'll do, so
+if you start with RT & A, then you'll do one many button sequence,
+whereas LT & Y would do another.
