@@ -72,6 +72,13 @@ Analysis of games (or genres) to find out what their essence is.
 [http://circletoconfirm.tumblr.com/post/20106153709/what-i-talk-about-when-i-talk-about-dragon-quest-part](Circle
 to Confirm)
 
+The abstraction of Dragon Quest: A randomly generated deep
+dungeon. Every step you take takes away 1 life. Every ten steps (on to
+un-covered terrain) gives you 1/10 of a life. Every hundred steps (on
+to previously covered terrain) gives you 1/100 of a life. At the
+center/top is an inn where you can sleep and get back up to full
+life. Your task: get to the bottom.
+
 ## Mega Man
 ## Final Fantasy XIII
 ## Starcraft
