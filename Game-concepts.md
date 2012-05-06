@@ -235,3 +235,9 @@ less possible in ballet. One idea is to have a chording system where
 your first button press determines which other sequence you'll do, so
 if you start with RT & A, then you'll do one many button sequence,
 whereas LT & Y would do another.
+
+# Battle Chess
+
+A Chess game where you got in RPG fights (or Street Fighter fights?)
+when you landed in the same spot. You can fight if before or after
+moving?
