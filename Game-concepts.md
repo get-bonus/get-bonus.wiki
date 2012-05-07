@@ -241,3 +241,28 @@ whereas LT & Y would do another.
 A Chess game where you got in RPG fights (or Street Fighter fights?)
 when you landed in the same spot. You can fight if before or after
 moving?
+
+# Progression systems and bite-sized games
+
+One thing that is definitely enjoyable about games is seeing numbers
+get higher and gaining the ability to do cooler and crazier
+things. This is why the end-game of many JRPGs is so satisfying. This
+clearly conflicts with bite-sized game sessions that are basically
+disconnected.
+
+One idea I've had (that is briefly mentioned above) is to simply give
+the player everything and making the challenges more intense. This
+isn't really progression though, it's just power-fantasy.
+
+Another idea is to give the player a random endowment of abilities
+that they must make do with. Sometimes this will be really powerful
+and other times not. You could even ensure that they don't get the
+powers out of order.
+
+A variation of the above is to bolt the progression system on to the
+outside of the short session system whereby they accumulate
+XP/gold/whatever and get more stuff.
+
+One problem with this is that it imbalances leaderboards/etc against
+the new players. One solution is to give access to the greater
+abilities, but punish their use. (Or have alternate boards.)
