@@ -1,0 +1,29 @@
+Malstrom's blog had a series about the ideal console. His list:
+
+* Permanent Digital Ownership
+* Let me choose my controller
+* Multiple controllers in a package
+* Continue the experiences that worked...
+* Don't continue what doesn't work
+
+* Region Free
+* Allows pre-owned games
+* Lend digital games
+
+* Spawning (like DS download play)
+
+* Battery life
+* Storage space
+* Comfort
+* Durability
+
+* Move digital games to a physical format (like a cartridge) for
+  future consoles
+  
+* Leaderboards
+* Achievements
+* Speed-run ghosts
+
+* Free, online multiplayer
+* Demos
+
