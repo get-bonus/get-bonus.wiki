@@ -27,3 +27,16 @@ Malstrom's blog had a series about the ideal console. His list:
 * Free, online multiplayer
 * Demos
 
+* Memory inside the controller --- for your saves
+
+* Cartridges (fast loading times)
+* No moving parts
+* Affordable controllers
+* Perfect D-pad
+* Affordable price ($99?)
+* No bloatware (ads, pre-installed stuff)
+* Content ownership
+
+* Complete package (controllers, game, etc)
+
+
