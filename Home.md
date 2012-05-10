@@ -171,3 +171,4 @@ algorithms that could do that and create interesting things.
 * [[http://kotaku.com/5558166/in-praise-of-sticky-friction][In Praise Of Sticky Friction]]
 * [What Makes A Game?](http://www.gamasutra.com/view/feature/167418/what_makes_a_game.php)
 * [Hard games inspire your life](http://insertcredit.com/2012/04/09/playing-to-win-at-life/)
+* [Platformer level generation](http://www.gamasutra.com/view/feature/170049/How_to_Make_Insane_Procedural_Platformer_Levels_.php?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+GamasutraFeatureArticles+%28Gamasutra+Feature+Articles%29)
