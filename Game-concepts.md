@@ -266,3 +266,13 @@ XP/gold/whatever and get more stuff.
 One problem with this is that it imbalances leaderboards/etc against
 the new players. One solution is to give access to the greater
 abilities, but punish their use. (Or have alternate boards.)
+
+# 2D Demon's Souls
+
+XXX Develop
+
+Top down
+Lock on and circle
+Independent swings
+Shield thickness
+Weight and roll
