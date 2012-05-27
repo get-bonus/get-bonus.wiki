@@ -10,7 +10,7 @@
 * Maze (Pac Man, Pac Man CE DX)
 * Platformer: Screen (Bubble Bobble)
 * Platformer: Side-Scroller (Super Mario Brothers)
-* Platformer: Endless Runner (Canabalt)
+* Platformer: Endless Runner (Canabalt + Gunstar Heroes)
 * Platformer: Swinging (PixelJunk Eden)
 * Puzzle: Escape (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines)
