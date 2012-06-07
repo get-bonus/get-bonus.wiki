@@ -176,3 +176,4 @@ algorithms that could do that and create interesting things.
 ## Programming
 
 * [Raincat - Haskell game](http://raincat.bysusanlin.com/)
+* [2D Platformer programming](http://higherorderfun.com/blog/2012/05/20/the-guide-to-implementing-2d-platformers/)
