@@ -33,6 +33,7 @@
 * Tactics: RPG (Ogre Battle, Final Fantasy Tactics, Descent Board Game)
 * Tactics: Card-based (Metal Gear Acid, Masked Ninja Hanamaru)
 * Tactics: Action (Valkyria Chronicles, Resonance of Face)
+* Quiz: Word (Scrabble, Word Realms)
 
 # Sub Concepts
 
