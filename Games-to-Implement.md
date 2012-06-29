@@ -56,6 +56,11 @@ own kind of game.
   really different examples---Star Ocean, Tales, Resonance of Fate,
   Eternal Sonata, etc. Even FF has quite a few unique things,
   especially FF13's stagger/paradigm system.
+
+  I like quasi-tactical systems, like Wild Arms or Radiant Historia. I
+  like interesting power management systems like Dragon Quest's
+  charging or the system from the Penny Arcade RPG where you gain MP
+  every round but start at 0.
   
 * Desktop Dungeons is an interesting roguelike approach to the
   grinding/resource management sub-system in most RPGs. Obviously
