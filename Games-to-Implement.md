@@ -60,7 +60,9 @@ own kind of game.
   I like quasi-tactical systems, like Wild Arms or Radiant Historia. I
   like interesting power management systems like Dragon Quest's
   charging or the system from the Penny Arcade RPG where you gain MP
-  every round but start at 0.
+  every round but start at 0. Or Bravely Default Flying Faerie where
+  you can store turns or go into turn default. (Similarly, like
+  Valkyria Chronicles where your later turns have less capabilities.)
   
 * Desktop Dungeons is an interesting roguelike approach to the
   grinding/resource management sub-system in most RPGs. Obviously
