@@ -8,7 +8,7 @@
 * Brawler (River City Ransom, TMNT)
 * Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters)
 * Maze (Pac Man, Pac Man CE DX)
-* Platformer: Screen (Bubble Bobble)
+* Platformer: Screen (Bubble Bobble, Mario Brothers)
 * Platformer: Side-Scroller (Super Mario Brothers)
 * Platformer: Endless Runner (Canabalt + Gunstar Heroes)
 * Platformer: Swinging (PixelJunk Eden)
