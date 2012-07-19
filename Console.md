@@ -39,4 +39,5 @@ Malstrom's blog had a series about the ideal console. His list:
 
 * Complete package (controllers, game, etc)
 
-
+* Subscription model for games... $10 for a year of updates, some
+  price to buy in forever
