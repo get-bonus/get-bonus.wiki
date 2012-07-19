@@ -43,6 +43,12 @@ own kind of game.
 * Platforming games with toroid levels pose unique challenges,
   especially when vertically oriented.
   
+* The types of things in platformers are very different too: things
+  that move in horiz lines, vertical lines, waves, circles; things
+  that spring; platforms that fall apart after you touch them... maybe
+  after a little while; areas (like underwater) with less gravity; etc
+  (Mega Man 7 is very diverse.)
+  
 * Auto-scrolling in platformers creates tension. So do time limits in
   many games. Tension is crucial. Never boring. Always gunning.
   
