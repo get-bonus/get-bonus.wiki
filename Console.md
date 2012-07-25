@@ -41,3 +41,7 @@ Malstrom's blog had a series about the ideal console. His list:
 
 * Subscription model for games... $10 for a year of updates, some
   price to buy in forever
+  
+* Or just iPhone + iCade mobile + TV out?
+
+* Experiment with Raspberry Pi based and learn about Ouya
