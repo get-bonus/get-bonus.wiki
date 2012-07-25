@@ -5,6 +5,7 @@
 * Action Platformer: Melee (Castlevania, Ninja Gaiden)
 * Action Platformer: RPGy (Castlevania SOTN, Zelda 2, Demon Souls)
 * Action: Melee (Bayonetta, Muramasa)
+* Action: Reflex (Megaton Punch, Reaction Time)
 * Brawler (River City Ransom, TMNT)
 * Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters)
 * Maze (Pac Man, Pac Man CE DX)
