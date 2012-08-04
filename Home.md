@@ -166,6 +166,7 @@ algorithms that could do that and create interesting things.
 * [Tutorials of Zelda](http://www.gamasutra.com/blogs/CaryChichester/20120326/167219/Tutorials_of_Zelda_When_Do_Players_Get_to_quotPlayquot.php)
 * Tim Rogers is amaaaaazing
 ** [God Hand video review](https://www.youtube.com/watch?v=t8-ZQV6KqPI&list=UUpU25wScFNqTma3kHOIkwww&index=19&feature=plcp)
+** [Dyad](http://vimeo.com/46122336)
 * [QR Codes](https://en.wikipedia.org/wiki/Qr_code) [Implementation](http://fukuchi.org/works/qrencode/index.html.en)
 * [Ziggurat and smart bombs](http://circletoconfirm.tumblr.com/post/18216288392/ziggurat-post-froth-smartbomb)
 * [[http://kotaku.com/5558166/in-praise-of-sticky-friction][In Praise Of Sticky Friction]]
