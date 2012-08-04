@@ -64,6 +64,8 @@ Random ideas:
 - Disguises
 - Hack computers to turn off cameras, revise routes, etc
 
+Example: http://indiegames.com/2012/08/reinventing_stealth_in_2d_with.html
+
 # Training Modes
 
 When I play shmups, my goal is to 1CC the game and get a high
