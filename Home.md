@@ -173,6 +173,10 @@ algorithms that could do that and create interesting things.
 * [What Makes A Game?](http://www.gamasutra.com/view/feature/167418/what_makes_a_game.php)
 * [Hard games inspire your life](http://insertcredit.com/2012/04/09/playing-to-win-at-life/)
 * [Platformer level generation](http://www.gamasutra.com/view/feature/170049/How_to_Make_Insane_Procedural_Platformer_Levels_.php?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+GamasutraFeatureArticles+%28Gamasutra+Feature+Articles%29)
+* Level Design Analysis
+** [Castlevania 01-03](http://telebunny.net/toastyblog/2012/08/castlevania-stages-01-03/)
+** [Castlevania 04-06](http://telebunny.net/toastyblog/2012/08/2d-castlevania-stages-04-06/)
+** [Mega Man](http://telebunny.net/talkingtime/showthread.php?t=12539)
 
 ## Programming
 
