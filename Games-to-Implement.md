@@ -29,6 +29,7 @@
 * Shooter: Horizontal (Galaga, Gradius, R-Type)
 * Shooter: Vertical (Guardian Legend, Star Soldier, Ikaruga, CAVE)
 * Shooter: Endless Horde (Ziggurat, Angry Birds(?))
+* Shooter: Rail (killer7, Sin & Punishment)
 * Sports: Action (Punch Out!, Tecmo Bowl, Super Dodge Ball, Roller Derby)
 * Sports: Simulation (Baseball Stars)
 * Tactics: Military (Advance Wars)
