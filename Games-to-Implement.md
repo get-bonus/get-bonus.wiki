@@ -18,6 +18,7 @@
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross)
 * Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
+* Puzzle: Layton-esque (Sokobon, the Train puzzles in Last Specter)
 * Racing: Side-Scroller (Excitebike)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
 * Rhythm (Parappa the Rappa, Project DIVA)
