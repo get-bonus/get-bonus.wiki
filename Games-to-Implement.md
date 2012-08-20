@@ -14,9 +14,10 @@
 * Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
   Impossible Game)
 * Platformer: Swinging (PixelJunk Eden)
+* Puzzle: Traditional (Sudoku)
 * Puzzle: Escape (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines)
-* Puzzle: Assembly (Pentomino/Daedalian Opus, Picross)
+* Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D)
 * Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
 * Puzzle: Layton-esque (Sokobon, the Train puzzles in Last Specter)
 * Racing: Side-Scroller (Excitebike)
