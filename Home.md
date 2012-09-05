@@ -178,6 +178,8 @@ algorithms that could do that and create interesting things.
 ** [Castlevania 04-06](http://telebunny.net/toastyblog/2012/08/2d-castlevania-stages-04-06/)
 ** [Mega Man](http://telebunny.net/talkingtime/showthread.php?t=12539)
 * [Super Ghouls and Ghosts](http://gamasutra.com/blogs/KevinTrepanier/20100129/86407/A_Game_Analysis_Super_Ghoulsn_Ghosts__Or_The_Doublejump_Done_Right.php)
+* Jump Analysis
+** [SMB3](http://meyermike.com/wp/?p=175) (and read earlier articles too, include jumping controls tester)
 
 ## Programming
 
