@@ -27,6 +27,7 @@
 * RPG: First-person (Dragon Warrior, Earthbound, Etrian Odyssey)
 * RPG: Third-person (Final Fantasy 6, FF13)
 * RPG: Third-person, Action (Super Mario RPG, Tri-Ace)
+* RPG: Third-person, MMOy (Xenoblade Chronicles)
 * Shooter: Arena (Asteroids, Smash TV)
 * Shooter: Horizontal (Galaga, Gradius, R-Type)
 * Shooter: Vertical (Guardian Legend, Star Soldier, Ikaruga, CAVE)
