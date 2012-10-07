@@ -36,6 +36,7 @@
 * Sports: Action (Punch Out!, Tecmo Bowl, Super Dodge Ball, Roller Derby)
 * Sports: Simulation (Baseball Stars)
 * Sports: Pinball
+* Sports: Action: Dodgeball (The Gravitron Section of VVVVVV)
 * Tactics: Military (Advance Wars)
 * Tactics: RPG (Ogre Battle, Final Fantasy Tactics, Descent Board Game)
 * Tactics: Card-based (Metal Gear Acid, Masked Ninja Hanamaru)
