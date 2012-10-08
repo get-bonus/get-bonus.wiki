@@ -45,7 +45,7 @@
 * Tactics: Action (Valkyria Chronicles, Resonance of Face)
 * Quiz: Word (Scrabble, Word Realms)
 
-# Sub Concepts
+# Sub Concepts and Gimmicks
 
 Unique little ticks about some games that don't really count as their
 own kind of game.
@@ -56,8 +56,14 @@ own kind of game.
 * The types of things in platformers are very different too: things
   that move in horiz lines, vertical lines, waves, circles; things
   that spring; platforms that fall apart after you touch them... maybe
-  after a little while; areas (like underwater) with less gravity; etc
+  after a little while (MM7 and SMW2) and maybe slowly break after
+  each touch; areas (like underwater) with less gravity; etc
   (Mega Man 7 is very diverse.)
+  
+* Gravity flipping. VVVVVV for platforming and Metal Storm for
+  action. Also, MS it is not "personal" but "global" flipping. Mega
+  Man's Gravity Man has flipping in the level, as does Super
+  Castlevania.
   
 * Auto-scrolling in platformers creates tension. So do time limits in
   many games. Tension is crucial. Never boring. Always gunning.
