@@ -22,6 +22,7 @@
 * Puzzle: Layton-esque (Sokobon, the Train puzzles in Last Specter)
 * Racing: Side-Scroller (Excitebike)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
+* Racing: Flying (NiGHTS)
 * Rhythm (Parappa the Rappa, Project DIVA)
 * RPG: Action (Legend of Zelda, Secret of Mana)
 * RPG: First-person (Dragon Warrior, Earthbound, Etrian Odyssey)
