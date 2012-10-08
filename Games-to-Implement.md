@@ -58,7 +58,8 @@ own kind of game.
   that spring; platforms that fall apart after you touch them... maybe
   after a little while (MM7 and SMW2) and maybe slowly break after
   each touch; areas (like underwater) with less gravity; etc
-  (Mega Man 7 is very diverse.)
+  (Mega Man 7 is very diverse.); platforms that slide you off, like
+  conveyor belts.
   
 * Gravity flipping. VVVVVV for platforming and Metal Storm for
   action. Also, MS it is not "personal" but "global" flipping. Mega
