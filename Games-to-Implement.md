@@ -57,9 +57,11 @@ own kind of game.
   that move in horiz lines, vertical lines, waves, circles; things
   that spring; platforms that fall apart after you touch them... maybe
   after a little while (MM7 and SMW2) and maybe slowly break after
-  each touch; areas (like underwater) with less gravity; etc
-  (Mega Man 7 is very diverse.); platforms that slide you off, like
-  conveyor belts.
+  each touch (or move in directions other than down); areas (like
+  underwater) with less gravity; etc (Mega Man 7 is very diverse.);
+  platforms that slide you off, like conveyor belts; platforms that
+  disappear from right to left or left to right when you get on them
+  (MM4).
   
 * Gravity flipping. VVVVVV for platforming and Metal Storm for
   action. Also, MS it is not "personal" but "global" flipping. Mega
