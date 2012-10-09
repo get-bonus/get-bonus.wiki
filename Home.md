@@ -187,3 +187,4 @@ algorithms that could do that and create interesting things.
 * [2D Platformer programming](http://higherorderfun.com/blog/2012/05/20/the-guide-to-implementing-2d-platformers/)
 * [Tile Based Games](http://www.tonypa.pri.ee/tbw/start.html)
 * [2D Vision](http://simblob.blogspot.com/2012/07/2d-visibility.html)
+* [2D lighting on sprites](http://robotloveskitty.tumblr.com/post/33164532086/legend-of-dungeon-dynamic-lighting-on-sprites)
