@@ -94,6 +94,20 @@ own kind of game.
   NetHack and Rogue in general are a bit like this too, but I think
   they emphasize exploration (and are very long) rather than the
   micro-games I imagine.
+  
+* Randomization in games can have interesting effects. On the enemy
+  side, enemies are often random but equally often just run through
+  fixed patterns.
+
+  On the player side, things are more interesting. For example, Final
+  Fantasy there really isn't that much randomness in battle: you can
+  always choose and move and the only thing randomness does is cause
+  the last few digits of an attack to be different. We could imagine a
+  kind of Final Fantasy that played more like Magic: The Gathering
+  where you are randomly given access to a hand of attacks (similar to
+  Metal Gear Acid.) There could be variations like having a hand but
+  being able to pick anything when you re-draw, to being able to pick
+  the order you'll get the cards in, but not being able to change it.
 
 # Analysis
 
