@@ -20,7 +20,7 @@
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D)
 * Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
 * Puzzle: Layton-esque (Sokobon, the Train puzzles in Last Specter)
-* Racing: Side-Scroller (Excitebike)
+* Racing: Side-Scroller (Excitebike, Motocross Maniacs, Uniracers)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
 * Racing: Flying (NiGHTS)
 * Rhythm (Parappa the Rappa, Project DIVA)
