@@ -172,6 +172,15 @@ more or a reason to read more or both?
 Could you do it with your Google Reader list? Could dialog be Tweets
 and Facebook messages? 
 
+# Random Generation Techniques
+
+Generate the player's path, not the level, but then place
+obstacles. Thickness of the path (average). Time sensitivity
+(obstacles never pass it, they only pass for %)
+
+Generate the state machine (transducer) for an AI---look at RPS
+Warrior, look at FF12's Gambit System.
+
 # Going to 11
 
 My favourite games go to 11. I wonder how other games can go to 11?
