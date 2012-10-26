@@ -14,7 +14,7 @@
 * Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
   Impossible Game)
 * Platformer: Swinging (PixelJunk Eden)
-* Puzzle: Traditional (Sudoku)
+* Puzzle: Traditional (Sudoku, Shove It!)
 * Puzzle: Escape (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D)
