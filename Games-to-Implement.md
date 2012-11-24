@@ -15,7 +15,9 @@
   Impossible Game)
 * Platformer: Swinging (PixelJunk Eden)
 * Puzzle: Traditional (Sudoku, Shove It!)
-* Puzzle: Escape (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
+* Puzzle: Escape: Top-down (Adventures of Lolo, Chip's Challenge,
+  Escape!, Bomberman(?))
+* Puzzle: Escape: Platformer (Bugs Bunny's Crazy Castle)
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D)
 * Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
