@@ -41,7 +41,7 @@
 * Sports: Pinball (Crush Pinball)
 * Sports: Action: Dodgeball (The Gravitron Section of VVVVVV)
 * Sports: Action: Climbing (QWOP)
-* Tactics: Military (Advance Wars)
+* Tactics: Military (Advance Wars, Nectaris/Military Madness)
 * Tactics: RPG (Ogre Battle, Final Fantasy Tactics, Descent Board Game)
 * Tactics: Card-based (Metal Gear Acid, Masked Ninja Hanamaru)
 * Tactics: Action (Valkyria Chronicles, Resonance of Face)
