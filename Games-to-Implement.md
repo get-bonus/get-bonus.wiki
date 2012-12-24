@@ -4,6 +4,7 @@
 * Action Platformer: Gun (Metroid, Contra, Mega Man, Kirby's Adventure)
 * Action Platformer: Melee (Castlevania, Ninja Gaiden)
 * Action Platformer: RPGy (Castlevania SOTN, Zelda 2, Demon's Souls)
+* Action: Mech (Assault Suits)
 * Action: Melee (Bayonetta, Muramasa, Malicious, Demon's Souls, Monster Hunter)
 * Action: Reflex (Megaton Punch, Reaction Time)
 * Brawler (River City Ransom, TMNT)
