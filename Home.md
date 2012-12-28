@@ -183,7 +183,9 @@ algorithms that could do that and create interesting things.
 ** [SMB3](http://meyermike.com/wp/?p=175) (and read earlier articles
 *too, include jumping controls tester)
 * Level design
-** [SMB3](http://www.significant-bits.com/super-mario-bros-3-level-design-lessons)
+**
+*[SMB3](http://www.significant-bits.com/super-mario-bros-3-level-design-lessons)
+* [Pure Gameplay](http://www.giantbomb.com/profile/pepsiman/when-games-were-still-just-games-returning-to-the-roots/46-58643/)
 
 ## Programming
 

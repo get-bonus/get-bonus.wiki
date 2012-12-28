@@ -32,7 +32,7 @@
 * RPG: Third-person (Final Fantasy 6, FF13)
 * RPG: Third-person, Action (Super Mario RPG, Tri-Ace)
 * RPG: Third-person, MMOy (Xenoblade Chronicles)
-* Shooter: Arena (Asteroids, Smash TV)
+* Shooter: Arena (Asteroids, Smash TV, Bangai-O)
 * Shooter: Horizontal (Galaga, Gradius, R-Type)
 * Shooter: Vertical (Guardian Legend, Star Soldier, Ikaruga, CAVE)
 * Shooter: Endless Horde (Ziggurat, Angry Birds(?))
@@ -89,9 +89,11 @@ own kind of game.
   I like quasi-tactical systems, like Wild Arms or Radiant Historia. I
   like interesting power management systems like Dragon Quest's
   charging or the system from the Penny Arcade RPG where you gain MP
-  every round but start at 0. Or Bravely Default Flying Faerie where
-  you can store turns or go into turn default. (Similarly, like
-  Valkyria Chronicles where your later turns have less capabilities.)
+  every round but start at 0 (the Penny Arcade game has many other
+  interesting things, like the way summoning works, the prophecies,
+  and the gardens.) Or Bravely Default Flying Faerie where you can
+  store turns or go into turn default. (Similarly, like Valkyria
+  Chronicles where your later turns have less capabilities.)
   
 * Desktop Dungeons is an interesting roguelike approach to the
   grinding/resource management sub-system in most RPGs. Obviously
