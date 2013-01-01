@@ -168,6 +168,7 @@ algorithms that could do that and create interesting things.
 ** [God Hand video review](https://www.youtube.com/watch?v=t8-ZQV6KqPI&list=UUpU25wScFNqTma3kHOIkwww&index=19&feature=plcp)
 ** [Dyad](http://vimeo.com/46122336)
 ** [Videofriction](http://insertcredit.com/2012/11/21/regarding-the-perfect-situational-compound-videofriction/)
+** [Gasketball](http://kotaku.com/5972232/why-a-free-ipad-game-is-better-than-every-blockbuster-game-released-in-2012)
 * [QR Codes](https://en.wikipedia.org/wiki/Qr_code) [Implementation](http://fukuchi.org/works/qrencode/index.html.en)
 * [Ziggurat and smart bombs](http://circletoconfirm.tumblr.com/post/18216288392/ziggurat-post-froth-smartbomb)
 * [[http://kotaku.com/5558166/in-praise-of-sticky-friction][In Praise Of Sticky Friction]]
