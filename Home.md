@@ -187,6 +187,10 @@ algorithms that could do that and create interesting things.
 **
 *[SMB3](http://www.significant-bits.com/super-mario-bros-3-level-design-lessons)
 * [Pure Gameplay](http://www.giantbomb.com/profile/pepsiman/when-games-were-still-just-games-returning-to-the-roots/46-58643/)
+* [Bad Game Design](http://www.designersnotebook.com/Design_Resources/No_Twinkie_Database/no_twinkie_database.htm)
+* [Enemy Attack Patterns](http://rpgmaker.net/articles/698/)
+* [Platformer Design Tips](http://devmag.org.za/2011/01/18/11-tips-for-making-a-fun-platformer/)
+* [Chemistry of Game Design](http://www.gamasutra.com/view/feature/1524/the_chemistry_of_game_design.php)
 
 ## Programming
 
@@ -195,3 +199,4 @@ algorithms that could do that and create interesting things.
 * [Tile Based Games](http://www.tonypa.pri.ee/tbw/start.html)
 * [2D Vision](http://simblob.blogspot.com/2012/07/2d-visibility.html)
 * [2D lighting on sprites](http://robotloveskitty.tumblr.com/post/33164532086/legend-of-dungeon-dynamic-lighting-on-sprites)
+* [Collision Detection](http://gamedev.tutsplus.com/tutorials/implementation/collision-detection-with-the-separating-axis-theorem/)
