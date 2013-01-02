@@ -190,6 +190,7 @@ algorithms that could do that and create interesting things.
 * [Bad Game Design](http://www.designersnotebook.com/Design_Resources/No_Twinkie_Database/no_twinkie_database.htm)
 * [Enemy Attack Patterns](http://rpgmaker.net/articles/698/)
 * [Platformer Design Tips](http://devmag.org.za/2011/01/18/11-tips-for-making-a-fun-platformer/)
+** [More](http://devmag.org.za/2012/07/19/13-more-tips-for-making-a-fun-platformer/)
 * [Chemistry of Game Design](http://www.gamasutra.com/view/feature/1524/the_chemistry_of_game_design.php)
 
 ## Programming
@@ -199,4 +200,6 @@ algorithms that could do that and create interesting things.
 * [Tile Based Games](http://www.tonypa.pri.ee/tbw/start.html)
 * [2D Vision](http://simblob.blogspot.com/2012/07/2d-visibility.html)
 * [2D lighting on sprites](http://robotloveskitty.tumblr.com/post/33164532086/legend-of-dungeon-dynamic-lighting-on-sprites)
+** [More](http://www.mattgreer.org/post/4dynamicLightingShadows)
 * [Collision Detection](http://gamedev.tutsplus.com/tutorials/implementation/collision-detection-with-the-separating-axis-theorem/)
+* [Palette Generation](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
