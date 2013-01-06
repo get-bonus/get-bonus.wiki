@@ -30,7 +30,7 @@
 * RPG: Action (Legend of Zelda, Secret of Mana)
 * RPG: First-person (Dragon Warrior, Earthbound, Etrian Odyssey)
 * RPG: Third-person (Final Fantasy 6, FF13)
-* RPG: Third-person, Action (Super Mario RPG, Tri-Ace)
+* RPG: Third-person, Action (Super Mario RPG, Tri-Ace, Tales)
 * RPG: Third-person, MMOy (Xenoblade Chronicles)
 * Shooter: Arena (Asteroids, Smash TV, Bangai-O)
 * Shooter: Horizontal (Galaga, Gradius, R-Type)
@@ -47,6 +47,7 @@
 * Tactics: RPG (Ogre Battle, Final Fantasy Tactics, Descent Board Game)
 * Tactics: Card-based (Metal Gear Acid, Masked Ninja Hanamaru)
 * Tactics: Action (Valkyria Chronicles, Resonance of Face)
+* Tactics: Abstract (Battleship)
 * Quiz: Word (Scrabble, Word Realms)
 
 # Sub Concepts and Gimmicks
