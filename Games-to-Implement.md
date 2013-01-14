@@ -15,7 +15,7 @@
 * Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
   Impossible Game)
 * Platformer: Swinging (PixelJunk Eden)
-* Puzzle: Traditional (Sudoku, Shove It!)
+* Puzzle: Traditional (Sudoku, Shove It! / Shot Cube from Tales of Graces)
 * Puzzle: Escape: Top-down (Adventures of Lolo, Chip's Challenge,
   Escape!, Bomberman(?))
 * Puzzle: Escape: Platformer (Bugs Bunny's Crazy Castle)
