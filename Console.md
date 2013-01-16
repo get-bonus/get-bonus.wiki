@@ -45,3 +45,4 @@ Malstrom's blog had a series about the ideal console. His list:
 * Or just iPhone + iCade mobile + TV out?
 
 * Experiment with Raspberry Pi based and learn about Ouya
+** Or something like: http://www.gcw-zero.com/
