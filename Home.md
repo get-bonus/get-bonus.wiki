@@ -193,6 +193,7 @@ algorithms that could do that and create interesting things.
 ** [More](http://devmag.org.za/2012/07/19/13-more-tips-for-making-a-fun-platformer/)
 * [Chemistry of Game Design](http://www.gamasutra.com/view/feature/1524/the_chemistry_of_game_design.php)
 * [Fighting Games](http://insertcredit.com/2013/01/14/the-educated-gentlepersons-fighting-game-primer/)
+* [Metroidvania](http://subtractivedesign.blogspot.com/2013/01/guide-to-making-metroidvania-style.html?spref=tw)
 
 ## Programming
 
