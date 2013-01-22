@@ -20,6 +20,7 @@
   Escape!, Bomberman(?))
 * Puzzle: Escape: Platformer (Bugs Bunny's Crazy Castle)
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines, Columns)
+* Puzzle: Fighting (Puzzle Fighter, 10,000,000)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D, Pushmo/Crashmo)
 * Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
 * Puzzle: Layton-esque (Sokobon, the Train puzzles in Last Specter)
