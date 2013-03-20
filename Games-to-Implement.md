@@ -1,7 +1,8 @@
 # Main Concepts
 
 * Action: Stealth (Metal Gear Solid, Metal Gear 2: Solid Snake, MGS Ghost Babel)
-* Action Platformer: Gun (Metroid, Contra, Mega Man, Kirby's Adventure)
+* Action Platformer: Gun (Metroid, Contra, Mega Man, Kirby's
+  Adventure, Metal Storm)
 * Action Platformer: Melee (Castlevania, Ninja Gaiden)
 * Action Platformer: RPGy (Castlevania SOTN, Zelda 2, Demon's Souls)
 * Action: Mech (Assault Suits)
