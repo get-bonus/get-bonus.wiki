@@ -120,6 +120,10 @@ own kind of game.
   being able to pick anything when you re-draw, to being able to pick
   the order you'll get the cards in, but not being able to change it.
 
+* A game where you can switch between a top-down perspective (like
+  Zelda) and a outside perspective (like Metroid/Castlevania) at any
+  time. How would that work?
+
 # Analysis
 
 Analysis of games (or genres) to find out what their essence is.
