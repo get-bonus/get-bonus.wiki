@@ -14,7 +14,7 @@
 * Platformer: Screen (Bubble Bobble, Mario Brothers)
 * Platformer: Side-Scroller (Super Mario Brothers)
 * Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
-  Impossible Game)
+  Impossible Game, Tiny Wings, Badland)
 * Platformer: Swinging (PixelJunk Eden)
 * Platformer: Job-based (New Ghostbusters II, Burning Rangers, The Firemen)
 * Puzzle: Traditional (Sudoku, Shove It! / Shot Cube from Tales of Graces)
