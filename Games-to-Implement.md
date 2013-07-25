@@ -124,6 +124,9 @@ own kind of game.
 * A game where you can switch between a top-down perspective (like
   Zelda) and a outside perspective (like Metroid/Castlevania) at any
   time. How would that work?
+  
+* Gears of War's Active Reload takes something that normally happens
+  automatically and makes it a tiny mini-game.
 
 # Analysis
 
