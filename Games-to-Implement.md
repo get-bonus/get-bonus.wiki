@@ -127,6 +127,13 @@ own kind of game.
   
 * Gears of War's Active Reload takes something that normally happens
   automatically and makes it a tiny mini-game.
+  
+* NIER has a unique way of adding bullet-hell style geometric attacks
+  to an otherwise typical 3D action game. It makes me think that you
+  could do the same in other action games, like a Zelda-style game.
+  
+* Devil May Cry's requirement to hold the R1 button to use the gun is
+  like the clutch in a standard drive car.
 
 # Analysis
 
