@@ -134,6 +134,10 @@ own kind of game.
   
 * Devil May Cry's requirement to hold the R1 button to use the gun is
   like the clutch in a standard drive car.
+  
+* Muramasa in Fury mode has lots of interesting boss patterns. I
+  recommend watching a video like "One Sword, No Secrets" to get a
+  good explanation of them.
 
 # Analysis
 
