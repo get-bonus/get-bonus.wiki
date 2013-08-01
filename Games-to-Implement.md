@@ -135,9 +135,14 @@ own kind of game.
 * Devil May Cry's requirement to hold the R1 button to use the gun is
   like the clutch in a standard drive car.
   
+* Devil May Cry 3 has a very neat boss---the Doppleganger---where you
+  had to destroy a environment statue to make it bright in the room
+  and then you could hurt the boss. 
+  
 * Muramasa in Fury mode has lots of interesting boss patterns. I
   recommend watching a video like "One Sword, No Secrets" to get a
   good explanation of them.
+  
 
 # Analysis
 
