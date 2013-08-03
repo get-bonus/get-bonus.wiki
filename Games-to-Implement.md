@@ -143,6 +143,8 @@ own kind of game.
   recommend watching a video like "One Sword, No Secrets" to get a
   good explanation of them.
   
+* DmC's Angel/Demon weapon system along with the two different kinds
+  of pulls is a nice mechanic.
 
 # Analysis
 
