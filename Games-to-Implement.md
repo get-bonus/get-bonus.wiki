@@ -36,7 +36,7 @@
 * RPG: Third-person (Final Fantasy 6, FF13)
 * RPG: Third-person, Action (Super Mario RPG, Tri-Ace, Tales)
 * RPG: Third-person, MMOy (Xenoblade Chronicles)
-* Shooter: Arena (Asteroids, Smash TV, Bangai-O)
+* Shooter: Arena (Asteroids, Smash TV, Bangai-O, Score Rush)
 * Shooter: Horizontal (Galaga, Gradius, R-Type)
 * Shooter: Vertical (Guardian Legend, Star Soldier, Ikaruga, CAVE)
 * Shooter: Endless Horde (Ziggurat, Angry Birds(?))
@@ -150,6 +150,11 @@ own kind of game.
   
 * DmC's Angel/Demon weapon system along with the two different kinds
   of pulls is a nice mechanic.
+  
+* Dual Stick shooters rely on two sticks, obviously. How can you map
+  this on to the SNES controller? Either have two D-pads, or have one
+  D-pad for movement and one for moving a cursor around the screen,
+  like S&P.
 
 # Analysis
 
