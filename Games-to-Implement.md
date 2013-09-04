@@ -23,6 +23,7 @@
 * Puzzle: Escape: Platformer (Bugs Bunny's Crazy Castle)
 * Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines, Columns, Krazy
   Kreatures, Super Puzzle Platformer Deluxe)
+* Puzzle: Descending Blocks (Bust-a-Move, Money Exchanger)
 * Puzzle: Fighting (Puzzle Fighter, 10,000,000)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D, Pushmo/Crashmo)
 * Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
