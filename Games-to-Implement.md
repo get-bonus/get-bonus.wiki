@@ -13,16 +13,14 @@
 * Maze (Pac Man, Pac Man CE DX)
 * Platformer: Screen (Bubble Bobble, Mario Brothers)
 * Platformer: Side-Scroller (Super Mario Brothers)
-* Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
-  Impossible Game, Tiny Wings, Badland)
+* Platformer: Endless Runner (Canabalt + Gunstar Heroes, The Impossible Game, Tiny Wings, Badland)
 * Platformer: Swinging (PixelJunk Eden)
+* Platformer: Pinball (I am Level)
 * Platformer: Job-based (New Ghostbusters II, Burning Rangers, The Firemen)
 * Puzzle: Traditional (Sudoku, Shove It! / Shot Cube from Tales of Graces)
-* Puzzle: Escape: Top-down (Adventures of Lolo, Chip's Challenge,
-  Escape!, Bomberman(?))
+* Puzzle: Escape: Top-down (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
 * Puzzle: Escape: Platformer (Bugs Bunny's Crazy Castle)
-* Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines, Columns, Krazy
-  Kreatures, Super Puzzle Platformer Deluxe)
+* Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines, Columns, Krazy Kreatures, Super Puzzle Platformer Deluxe)
 * Puzzle: Descending Blocks (Bust-a-Move, Money Exchanger)
 * Puzzle: Fighting (Puzzle Fighter, 10,000,000)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D, Pushmo/Crashmo)
