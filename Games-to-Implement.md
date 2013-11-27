@@ -41,6 +41,8 @@
 * Shooter: Wrap-around (Defender, Resogun)
 * Shooter: Endless Horde (Ziggurat, Angry Birds(?))
 * Shooter: Rail (killer7, Sin & Punishment, Wild Guns)
+* Shooter: Light Gun (House of the Dead)
+* Shooter: Typing (Typing of the Dead, Shakespeare DLC!)
 * Sports: Action (Punch Out!, Tecmo Bowl, Super Dodge Ball, Roller Derby)
 * Sports: Action: Climbing (QWOP)
 * Sports: Action: Dodgeball (The Gravitron Section of VVVVVV)
