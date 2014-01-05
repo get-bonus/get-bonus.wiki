@@ -62,6 +62,8 @@
 Unique little ticks about some games that don't really count as their
 own kind of game.
 
+* Braid has some epic mechanics.
+
 * Platforming games with toroid levels pose unique challenges,
   especially when vertically oriented.
   
