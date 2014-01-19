@@ -24,7 +24,7 @@
 * Puzzle: Descending Blocks (Bust-a-Move, Money Exchanger)
 * Puzzle: Fighting (Puzzle Fighter, 10,000,000)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D, Pushmo/Crashmo)
-* Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb)
+* Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb, BIT.TRIP BEAT)
 * Puzzle: Layton-esque (Sokobon, the Train puzzles in Last Specter)
 * Racing: Side-Scroller (Excitebike, Motocross Maniacs, Uniracers)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
