@@ -62,6 +62,8 @@
 Unique little ticks about some games that don't really count as their
 own kind of game.
 
+* Scaffold Now is weird: http://www.theverge.com/2014/1/26/5345396/scaffold-now-turns-tetris-into-an-addictive-and-irritating-platformer
+
 * Braid has some epic mechanics.
 
 * Platforming games with toroid levels pose unique challenges,
