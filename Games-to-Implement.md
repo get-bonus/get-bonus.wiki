@@ -6,14 +6,16 @@
 * Action Platformer: Melee (Castlevania, Ninja Gaiden)
 * Action Platformer: RPGy (Castlevania SOTN, Zelda 2, Demon's Souls)
 * Action: Mech (Assault Suits)
-* Action: Melee (Bayonetta, Muramasa, Malicious, Demon's Souls, Monster Hunter)
+* Action: Melee (Bayonetta, Muramasa, Malicious, Demon's Souls,
+  Monster Hunter, Slayin')
 * Action: Reflex (Megaton Punch, Reaction Time)
 * Brawler (River City Ransom, TMNT)
 * Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters)
 * Maze (Pac Man, Pac Man CE DX)
 * Platformer: Screen (Bubble Bobble, Mario Brothers)
 * Platformer: Side-Scroller (Super Mario Brothers)
-* Platformer: Endless Runner (Canabalt + Gunstar Heroes, The Impossible Game, Tiny Wings, Badland)
+* Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
+  Impossible Game, Tiny Wings, Badland, Flappy Bird)
 * Platformer: Swinging (PixelJunk Eden)
 * Platformer: Pinball (I am Level)
 * Platformer: Job-based (New Ghostbusters II, Burning Rangers, The Firemen)
