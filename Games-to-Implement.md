@@ -87,7 +87,10 @@ own kind of game.
   http://old.troygilbert.com/2006/10/the-movement-and-attack-mechanics-of-the-legend-of-zelda/
   
   http://gamedev.stackexchange.com/questions/8336/how-was-collision-detection-handled-in-the-legend-of-zelda-a-link-to-the-past
-  
+
+* Tactics games with "bumping" a la Smash Brothers to knock the
+  opponent off the edge of the map
+
 * Gravity flipping. VVVVVV for platforming and Metal Storm for
   action. Also, MS it is not "personal" but "global" flipping. Mega
   Man's Gravity Man has flipping in the level, as does Super
