@@ -29,7 +29,7 @@
 * Puzzle: Block Breaking (Arkanoid, Shatter, Wizorb, BIT.TRIP BEAT)
 * Puzzle: Layton-esque (Sokobon, the Train puzzles in Last Specter)
 * Puzzle: Words (Word Puttz)
-* Puzzle: Numbers (2048, Threes)
+* Puzzle: Numbers (2048, Threes, 2048 Tetris)
 * Racing: Side-Scroller (Excitebike, Motocross Maniacs, Uniracers)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
 * Racing: Flying (NiGHTS)
