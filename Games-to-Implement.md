@@ -39,6 +39,7 @@
 * RPG: Third-person (Final Fantasy 6, FF13*)
 * RPG: Third-person, Action (Super Mario RPG, Tri-Ace, Tales)
 * RPG: Third-person, MMOy (Xenoblade Chronicles)
+* Sandbox: Building (LEGOs, model trains)
 * Shooter: Arena (Asteroids, Space Dungeon, Smash TV, Bangai-O, Score Rush)
 * Shooter: Horizontal (Galaga, Gradius, R-Type)
 * Shooter: Vertical (Guardian Legend, Star Soldier, Ikaruga, CAVE)
