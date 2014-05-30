@@ -15,7 +15,7 @@
 * Platformer: Screen (Bubble Bobble, Mario Brothers)
 * Platformer: Side-Scroller (Super Mario Brothers)
 * Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
-  Impossible Game, Tiny Wings, Badland, Flappy Bird)
+  Impossible Game, Tiny Wings, Badland, Flappy Bird, Groove Coaster)
 * Platformer: Swinging (PixelJunk Eden)
 * Platformer: Pinball (I am Level)
 * Platformer: Job-based (New Ghostbusters II, Burning Rangers, The Firemen)
