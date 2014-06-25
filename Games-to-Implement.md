@@ -70,6 +70,8 @@ own kind of game.
 
 * Scaffold Now is weird: http://www.theverge.com/2014/1/26/5345396/scaffold-now-turns-tetris-into-an-addictive-and-irritating-platformer
 
+* Real sports are amazing: http://kotaku.com/soccer-the-kotaku-review-1595223097
+
 * Braid has some epic mechanics.
 
 * Platforming games with toroid levels pose unique challenges,
