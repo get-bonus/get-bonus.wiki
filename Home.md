@@ -14,7 +14,7 @@ console-style video games in the
 restricting ourselves to predominantly functional disposition. There
 are many hobbyist, experimental, and student video games written in
 Racket and function languages generally. Many of these games are not
-"console-style" or polish and many take large departures from
+"console-style" or polished and many take large departures from
 admirable functional programming practice in the interest of
 expediency. If you are willing to write ugly code, you might as well
 write ugly code in C.
