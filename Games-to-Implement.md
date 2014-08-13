@@ -19,6 +19,7 @@
 * Platformer: Swinging (PixelJunk Eden)
 * Platformer: Pinball (I am Level)
 * Platformer: Job-based (New Ghostbusters II, Burning Rangers, The Firemen)
+* Puzzle: Logic (Kakuro, KenKen, Sudoku, Minesweeper [Microsoft Treasure Hunt])
 * Puzzle: Traditional (Sudoku, Shove It! / Shot Cube from Tales of Graces)
 * Puzzle: Escape: Top-down (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
 * Puzzle: Escape: Platformer (Bugs Bunny's Crazy Castle)
