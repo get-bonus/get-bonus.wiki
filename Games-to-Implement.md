@@ -37,7 +37,7 @@
 * Racing: Flying (NiGHTS)
 * Rhythm (Parappa the Rappa, Project DIVA)
 * RPG: Action (Legend of Zelda, Secret of Mana)
-* RPG: First-person (Dragon Warrior, Earthbound, Etrian Odyssey)
+* RPG: First-person (Dragon Warrior, Earthbound, Etrian Odyssey, Heroine Dusk)
 * RPG: Third-person (Final Fantasy 6, FF13*)
 * RPG: Third-person, Action (Super Mario RPG, Tri-Ace, Tales)
 * RPG: Third-person, MMOy (Xenoblade Chronicles)
