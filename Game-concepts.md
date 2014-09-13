@@ -16,7 +16,7 @@ break unexpectedly, for example?) You could place cameras, etc.
 
 The planning stage of the game is obvious and seems like it could be
 fun. I think the real problem with this game concept would be the
-action stage. What would they player do while the spy was
+action stage. What would the player do while the spy was
 infiltrating? Would the player get to watch the whole map and know
 where the spy was---the enjoyment coming from watching how the scene
 plays out? Or, would the player have an active role? For example, they
