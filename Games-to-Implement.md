@@ -55,6 +55,7 @@
 * Sports: Action: Dodgeball (The Gravitron Section of VVVVVV)
 * Sports: Action: Soccer/Hockey (Nintendo World Cup, Nekketsu)
 * Sports: Action: Basketball (Ganbare Dunk Heroes)
+* Sports: Action: Tennis (TNNS)
 * Sports: Simulation (Baseball Stars)
 * Sports: Pinball (Crush Pinball)
 * Tactics: Military (Advance Wars, Nectaris/Military Madness, XCOM)
@@ -68,6 +69,15 @@
 
 Unique little ticks about some games that don't really count as their
 own kind of game.
+
+* TNNS has many variants, like "keep the ball in the air as long as
+  you can", "get to the goals with least time/stars", etc.
+
+* TenByEight's constraint that all configurations can be completed in
+  one go is a level generation strategy and you can consider the
+  blocks falling from above as falling form the next board. So that a
+  perfect play is consistently doing the best thing every time but
+  after a single mistake all bets are off.
 
 * Scaffold Now is weird: http://www.theverge.com/2014/1/26/5345396/scaffold-now-turns-tetris-into-an-addictive-and-irritating-platformer
 
