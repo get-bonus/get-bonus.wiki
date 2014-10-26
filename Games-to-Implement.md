@@ -70,6 +70,8 @@
 Unique little ticks about some games that don't really count as their
 own kind of game.
 
+* Puzzle collection: http://www.chiark.greenend.org.uk/~sgtatham/puzzles/
+
 * TNNS has many variants, like "keep the ball in the air as long as
   you can", "get to the goals with least time/stars", etc.
 
