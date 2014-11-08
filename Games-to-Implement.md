@@ -12,8 +12,8 @@
 * Brawler (River City Ransom, TMNT)
 * Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters, One Finger Death Punch)
 * Maze (Pac Man, Pac Man CE DX)
-* Platformer: Screen (Bubble Bobble, Mario Brothers)
-* Platformer: Side-Scroller (Super Mario Brothers)
+* Platformer: Screen (Bubble Bobble, Mario Brothers, Wizard Drop)
+* Platformer: Side-Scroller (Super Mario Brothers, Tuffy the Corgi)
 * Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
   Impossible Game, Tiny Wings, Badland, Flappy Bird, Groove Coaster)
 * Platformer: Swinging (PixelJunk Eden)
