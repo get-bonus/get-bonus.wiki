@@ -10,7 +10,7 @@
   Monster Hunter, Slayin'/Curses 'N Chaos)
 * Action: Reflex (Megaton Punch, Reaction Time)
 * Brawler (River City Ransom, TMNT)
-* Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters, One Finger Death Punch)
+* Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters, One Finger Death Punch, Pocket Rumble)
 * Maze (Pac Man, Pac Man CE DX)
 * Platformer: Screen (Bubble Bobble, Mario Brothers, Wizard Drop)
 * Platformer: Side-Scroller (Super Mario Brothers, Tuffy the Corgi)
