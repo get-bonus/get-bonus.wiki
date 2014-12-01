@@ -58,7 +58,8 @@
 * Sports: Action: Tennis (TNNS)
 * Sports: Simulation (Baseball Stars)
 * Sports: Pinball (Crush Pinball)
-* Tactics: Military (Advance Wars, Nectaris/Military Madness, XCOM)
+* Tactics: Military (Advance Wars, Nectaris/Military Madness, XCOM,
+  Close Castles)
 * Tactics: RPG (Ogre Battle, Final Fantasy Tactics, Descent Board Game)
 * Tactics: Card-based (Metal Gear Acid, Masked Ninja Hanamaru)
 * Tactics: Action (Valkyria Chronicles, Resonance of Face)
