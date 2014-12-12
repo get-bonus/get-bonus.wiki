@@ -71,6 +71,18 @@
 Unique little ticks about some games that don't really count as their
 own kind of game.
 
+* X-COM and games like it (Advance Wars, Fire Emblem, etc) often have
+  a random dice roll to determine if an action is successful. This
+  removes strategy from the game because there is just random
+  chance. An alternative would be to multiply the hit % by the
+  expected number of attacks and give the player that many successes
+  at various difficulty levels. For instance, there would be 1 attack
+  that could hit a 10% target, 5 that could hit a 50%, and an infinite
+  that could hit a 100% target. You could compute the optimal
+  play-through of a level to compute what these should be multiplied
+  by, but allow that to multiplied by a buffer that serves as a kind
+  of difficulty level.
+
 * Puzzle collection: http://www.chiark.greenend.org.uk/~sgtatham/puzzles/
 
 * TNNS has many variants, like "keep the ball in the air as long as
