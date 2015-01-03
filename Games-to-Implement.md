@@ -34,6 +34,7 @@
 * Puzzle: Match-3 (Puzzle & Dragons)
 * Racing: Side-Scroller (Excitebike, Motocross Maniacs, Uniracers)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
+* Racing: 3D: Arcade (Mario Kart)
 * Racing: Flying (NiGHTS)
 * Rhythm (Parappa the Rappa, Project DIVA)
 * RPG: Action (Legend of Zelda, Secret of Mana)
@@ -70,6 +71,10 @@
 
 Unique little ticks about some games that don't really count as their
 own kind of game.
+
+* Things like the Rocket Jump, damage boost, and the Melon in
+  Street-Fighter X Mega-Man are key to making speed-running
+  interesting.
 
 * X-COM and games like it (Advance Wars, Fire Emblem, etc) often have
   a random dice roll to determine if an action is successful. This
