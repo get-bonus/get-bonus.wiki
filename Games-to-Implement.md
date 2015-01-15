@@ -7,7 +7,7 @@
 * Action Platformer: RPGy (Castlevania SOTN, Zelda 2, Demon's Souls)
 * Action: Mech (Assault Suits)
 * Action: Melee (Bayonetta, Muramasa, Malicious, Demon's Souls,
-  Monster Hunter, Slayin'/Curses 'N Chaos, Alien Soldier)
+  Monster Hunter, Slayin'/Curses 'N Chaos, Alien Soldier, Vanquish)
 * Action: Reflex (Megaton Punch, Reaction Time)
 * Brawler (River City Ransom, TMNT)
 * Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters, One Finger Death Punch, Pocket Rumble)
