@@ -23,7 +23,7 @@
 * Puzzle: Traditional (Sudoku, Shove It! / Shot Cube from Tales of Graces)
 * Puzzle: Escape: Top-down (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
 * Puzzle: Escape: Platformer (Bugs Bunny's Crazy Castle)
-* Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines, Columns, Krazy Kreatures, Super Puzzle Platformer Deluxe)
+* Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines, Columns, Krazy Kreatures, Super Puzzle Platformer Deluxe, Puyo Puyo)
 * Puzzle: Descending Blocks (Bust-a-Move, Money Exchanger)
 * Puzzle: Fighting (Puzzle Fighter, 10,000,000)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D, Pushmo/Crashmo)
@@ -71,6 +71,10 @@
 
 Unique little ticks about some games that don't really count as their
 own kind of game.
+
+* Puyo Puyo Tetris is amazing in the way that it mixes the two games
+  together and the "big bang" mode of Tetris where you are trying to
+  drop Tetrises as fast as possible.
 
 * Things like the Rocket Jump, damage boost, and the Melon in
   Street-Fighter X Mega-Man are key to making speed-running
