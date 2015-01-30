@@ -61,7 +61,7 @@
 * Sports: Pinball (Crush Pinball)
 * Tactics: Military (Advance Wars, Nectaris/Military Madness, XCOM,
   Close Castles)
-* Tactics: RPG (Ogre Battle, Final Fantasy Tactics, Descent Board Game)
+* Tactics: RPG (Ogre Battle, Final Fantasy Tactics, Descent Board Game, Divinity: Original Sin, D&D)
 * Tactics: Card-based (Metal Gear Acid, Masked Ninja Hanamaru)
 * Tactics: Action (Valkyria Chronicles, Resonance of Face)
 * Tactics: Abstract (Battleship)
@@ -75,6 +75,11 @@ own kind of game.
 * Puyo Puyo Tetris is amazing in the way that it mixes the two games
   together and the "big bang" mode of Tetris where you are trying to
   drop Tetrises as fast as possible.
+
+* Divinity: Original Sin has a very cool environment effect system:
+  rain makes you wet and puts out fire which creates smoke which
+  obscures vision and being wet makes it easier to be frozen and get
+  shocked.
 
 * Things like the Rocket Jump, damage boost, and the Melon in
   Street-Fighter X Mega-Man are key to making speed-running
