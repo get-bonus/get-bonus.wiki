@@ -72,6 +72,9 @@
 Unique little ticks about some games that don't really count as their
 own kind of game.
 
+* Darkest Dungeon has a very cool style, user interface, and combat
+  system.
+
 * Puyo Puyo Tetris is amazing in the way that it mixes the two games
   together and the "big bang" mode of Tetris where you are trying to
   drop Tetrises as fast as possible.
