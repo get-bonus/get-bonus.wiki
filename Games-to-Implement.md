@@ -73,7 +73,9 @@ Unique little ticks about some games that don't really count as their
 own kind of game.
 
 * Darkest Dungeon has a very cool style, user interface, and combat
-  system.
+system.
+
+* Studying how to make racing tracks: http://gamasutra.com/view/feature/134845/a_rational_approach_to_racing_game_.php?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+GamasutraFeatureArticles+%28Gamasutra+Feature+Articles%29
 
 * Puyo Puyo Tetris is amazing in the way that it mixes the two games
   together and the "big bang" mode of Tetris where you are trying to
