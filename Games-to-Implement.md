@@ -229,8 +229,7 @@ Analysis of games (or genres) to find out what their essence is.
 ## Super Mario Brothers
 ## Dragon Quest
 
-[http://circletoconfirm.tumblr.com/post/20106153709/what-i-talk-about-when-i-talk-about-dragon-quest-part](Circle
-to Confirm)
+[Circle to Confirm](http://circletoconfirm.tumblr.com/post/20106153709/what-i-talk-about-when-i-talk-about-dragon-quest-part)
 
 The abstraction of Dragon Quest: A randomly generated deep
 dungeon. Every step you take takes away 1 life. Every ten steps (on to
@@ -245,6 +244,4 @@ life. Your task: get to the bottom.
 
 ## Resources
 
-Take a look at
-[http://www.gamasutra.com/view/feature/132457/game_design_essentials_20_rpgs.php?page=1](Game
-Design Essentials)
+Take a look at [Game Design Essentials](http://www.gamasutra.com/view/feature/132457/game_design_essentials_20_rpgs.php?page=1)
