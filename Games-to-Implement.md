@@ -105,6 +105,15 @@ http://gamasutra.com/view/feature/134845/a_rational_approach_to_racing_game_.php
   by, but allow that to multiplied by a buffer that serves as a kind
   of difficulty level.
 
+  Another way to do this would be to give an entire "bag" of dice at a
+  time. For instance, if the character used a D6, then you'd give a 1,
+  2, 3, 4, 5, and 6. You'd have to use all of them before you'd get
+  another set of dice. This would force you to decide when to use
+  them. The biggest danger in this is that you could meta-game it and
+  ensure that you never used a "Daily" Action (D&D4e terminology) on
+  something that would fail. I'm not sure if that is a good or bad
+  thing!
+
 * Puzzle collection: http://www.chiark.greenend.org.uk/~sgtatham/puzzles/
 
 * TNNS has many variants, like "keep the ball in the air as long as
