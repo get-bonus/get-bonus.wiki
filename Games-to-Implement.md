@@ -84,6 +84,8 @@ http://gamasutra.com/view/feature/134845/a_rational_approach_to_racing_game_.php
   together and the "big bang" mode of Tetris where you are trying to
   drop Tetrises as fast as possible.
 
+  Pacapong is crazy like that: http://kingpenguin.itch.io/pacapong
+
 * Divinity: Original Sin has a very cool environment effect system:
   rain makes you wet and puts out fire which creates smoke which
   obscures vision and being wet makes it easier to be frozen and get
