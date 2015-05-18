@@ -31,7 +31,7 @@
 * Puzzle: Layton-esque (Sokobon, the Train puzzles in Last Specter)
 * Puzzle: Words (Word Puttz)
 * Puzzle: Numbers (2048, Threes, 2048 Tetris)
-* Puzzle: Match-3 (Puzzle & Dragons)
+* Puzzle: Match-3 (Puzzle & Dragons (SMB Edition))
 * Racing: Side-Scroller (Excitebike, Motocross Maniacs, Uniracers)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
 * Racing: 3D: Arcade (Mario Kart)
