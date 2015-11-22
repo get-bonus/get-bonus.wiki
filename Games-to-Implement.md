@@ -56,7 +56,7 @@
 * Sports: Action: Dodgeball (The Gravitron Section of VVVVVV)
 * Sports: Action: Soccer/Hockey (Nintendo World Cup, Nekketsu)
 * Sports: Action: Basketball (Ganbare Dunk Heroes)
-* Sports: Action: Tennis (TNNS)
+* Sports: Action: Tennis (TNNS, Mario Tennis (Gamecube & Wii U))
 * Sports: Simulation (Baseball Stars, Mario Advance Golf Tour)
 * Sports: Pinball (Crush Pinball)
 * Tactics: Military (Advance Wars, Nectaris/Military Madness, XCOM, Close Castles)
