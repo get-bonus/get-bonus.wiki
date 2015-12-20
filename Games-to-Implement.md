@@ -1,4 +1,4 @@
-# Main Concepts
+Main Concepts
 
 * Action: Stealth (Metal Gear Solid, Metal Gear 2: Solid Snake, MGS
   Ghost Babel, Volume, Invisible Inc)
@@ -36,7 +36,7 @@
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
 * Racing: 3D: Arcade (Mario Kart)
 * Racing: Flying (NiGHTS)
-* Rhythm (Parappa the Rappa, Project DIVA)
+* Rhythm (Parappa the Rappa, Project DIVA, http://www.osmgame.com)
 * RPG: Action (Legend of Zelda, Secret of Mana)
 * RPG: First-person (Dragon Warrior, Earthbound, Etrian Odyssey, Heroine Dusk)
 * RPG: Third-person (Final Fantasy 6, FF13*)
