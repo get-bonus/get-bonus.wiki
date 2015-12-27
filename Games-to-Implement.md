@@ -40,7 +40,7 @@ Main Concepts
 * RPG: Action (Legend of Zelda, Secret of Mana)
 * RPG: First-person (Dragon Warrior, Earthbound, Etrian Odyssey, Heroine Dusk)
 * RPG: Third-person (Final Fantasy 6, FF13*)
-* RPG: Third-person, Action (Super Mario RPG, Tri-Ace, Tales)
+* RPG: Third-person, Action (Super Mario RPG, Tri-Ace, Tales, FF:Type-0)
 * RPG: Third-person, MMOy (Xenoblade Chronicles)
 * Sandbox: Building (LEGOs, model trains, Minecraft)
 * Shooter: Arena (Asteroids, Space Dungeon, Smash TV, Bangai-O, Score Rush, Inversus, Galak-Z)
@@ -70,6 +70,11 @@ Main Concepts
 
 Unique little ticks about some games that don't really count as their
 own kind of game.
+
+* Final Fantasy: Type-0 has an awesome system of lots of different
+  characters with different styles of weapons and fighting. It would
+  be cool if a game like Secret of Mana (with a similar system) had
+  made them more different like this game.
 
 * Darkest Dungeon has a very cool style, user interface, and combat
 system.
