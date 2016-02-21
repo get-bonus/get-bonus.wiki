@@ -12,7 +12,7 @@ Main Concepts
 * Brawler (River City Ransom, TMNT)
 * Fighting (Street Fighter II, Marvel vs Capcom, King of Fighters, One Finger Death Punch, Pocket Rumble)
 * Maze (Pac Man, Pac Man CE DX, Pac Man 256)
-* Platformer: Screen (Bubble Bobble, Mario Brothers, Wizard Drop)
+* Platformer: Screen (Bubble Bobble, Mario Brothers, Wizard Drop, Blitz Breaker)
 * Platformer: Side-Scroller (Super Mario Brothers, Tuffy the Corgi)
 * Platformer: Endless Runner (Canabalt + Gunstar Heroes, The
   Impossible Game, Punch Quest, Tiny Wings, Badland, Flappy Bird, Groove Coaster)
@@ -23,7 +23,7 @@ Main Concepts
 * Puzzle: Traditional (Sudoku, Shove It! / Shot Cube from Tales of Graces)
 * Puzzle: Escape: Top-down (Adventures of Lolo, Chip's Challenge, Escape!, Bomberman(?))
 * Puzzle: Escape: Platformer (Bugs Bunny's Crazy Castle)
-* Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines, Columns, Krazy Kreatures, Super Puzzle Platformer Deluxe, Puyo Puyo)
+* Puzzle: Falling Blocks (Tetris, Dr. Mario, Lumines, Columns, Krazy Kreatures, Super Puzzle Platformer Deluxe, Puyo Puyo, Tetris Attack)
 * Puzzle: Descending Blocks (Bust-a-Move, Money Exchanger)
 * Puzzle: Fighting (Puzzle Fighter, 10,000,000)
 * Puzzle: Assembly (Pentomino/Daedalian Opus, Picross, Picross 3D, Pushmo/Crashmo)
