@@ -71,6 +71,8 @@ Main Concepts
 Unique little ticks about some games that don't really count as their
 own kind of game.
 
+* Turn-based Mario platformer
+
 * Final Fantasy: Type-0 has an awesome system of lots of different
   characters with different styles of weapons and fighting. It would
   be cool if a game like Secret of Mana (with a similar system) had
