@@ -42,6 +42,7 @@ Main Concepts
 * RPG: Third-person (Final Fantasy 6, FF13*)
 * RPG: Third-person, Action (Super Mario RPG, Tri-Ace, Tales, FF:Type-0)
 * RPG: Third-person, MMOy (Xenoblade Chronicles)
+* RPG: Simulation (Knights of Pen and Paper)
 * Sandbox: Building (LEGOs, model trains, Minecraft)
 * Shooter: Arena (Asteroids, Space Dungeon, Smash TV, Bangai-O, Score Rush, Inversus, Galak-Z)
 * Shooter: Horizontal (Galaga, Gradius, R-Type)
