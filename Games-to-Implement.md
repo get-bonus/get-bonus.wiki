@@ -72,6 +72,9 @@ Main Concepts
 Unique little ticks about some games that don't really count as their
 own kind of game.
 
+* Blue Revolver shmup scoring system
+http://bluerevolverstg.tumblr.com/post/108234186702/flourish
+
 * Turn-based Mario platformer
 
 * Final Fantasy: Type-0 has an awesome system of lots of different
