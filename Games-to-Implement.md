@@ -75,6 +75,10 @@ own kind of game.
 * Blue Revolver shmup scoring system
 http://bluerevolverstg.tumblr.com/post/108234186702/flourish
 
+* Shmup pattern gen
+https://arxiv.org/pdf/1806.04718.pdf
+https://github.com/amidos2006/Talakat/wiki/Scripting-Language
+
 * Turn-based Mario platformer
 
 * Final Fantasy: Type-0 has an awesome system of lots of different
