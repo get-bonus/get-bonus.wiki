@@ -72,6 +72,9 @@ Main Concepts
 Unique little ticks about some games that don't really count as their
 own kind of game.
 
+* Dragon Quest formulas
+https://gamefaqs.gamespot.com/nes/563408-dragon-warrior/faqs/61640
+
 * Blue Revolver shmup scoring system
 http://bluerevolverstg.tumblr.com/post/108234186702/flourish
 
