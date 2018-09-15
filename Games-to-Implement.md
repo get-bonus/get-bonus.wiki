@@ -75,6 +75,10 @@ own kind of game.
 * Dragon Quest formulas
 https://gamefaqs.gamespot.com/nes/563408-dragon-warrior/faqs/61640
 
+* GMTK Game Jams
+https://www.youtube.com/watch?v=s2ebZXQ_J8Q
+https://www.youtube.com/watch?v=yDmjt-UfybM
+
 * Blue Revolver shmup scoring system
 http://bluerevolverstg.tumblr.com/post/108234186702/flourish
 
