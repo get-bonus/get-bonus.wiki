@@ -277,3 +277,5 @@ life. Your task: get to the bottom.
 ## Resources
 
 Take a look at [Game Design Essentials](http://www.gamasutra.com/view/feature/132457/game_design_essentials_20_rpgs.php?page=1)
+
+Look at Game Maker's Toolkit game jams
