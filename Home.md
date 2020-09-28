@@ -205,3 +205,4 @@ algorithms that could do that and create interesting things.
 ** [More](http://www.mattgreer.org/post/4dynamicLightingShadows)
 * [Collision Detection](http://gamedev.tutsplus.com/tutorials/implementation/collision-detection-with-the-separating-axis-theorem/)
 * [Palette Generation](http://devmag.org.za/2012/07/29/how-to-choose-colours-procedurally-algorithms/)
+* https://kotaku.com/random-generator-spits-out-hilarious-guilty-gear-style-1845135341
