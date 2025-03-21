@@ -32,6 +32,7 @@ Main Concepts
 * Puzzle: Words (Word Puttz)
 * Puzzle: Numbers (2048, Threes, 2048 Tetris)
 * Puzzle: Match-3 (Puzzle & Dragons (SMB Edition))
+* Puzzle: Mindsweeper (Doki Doki Idol Star Seeker)
 * Racing: Side-Scroller (Excitebike, Motocross Maniacs, Uniracers)
 * Racing: Top-down (RC Pro AM, Game Center CX racing game)
 * Racing: 3D: Arcade (Mario Kart)
